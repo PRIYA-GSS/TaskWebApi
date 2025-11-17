@@ -1,0 +1,6 @@
+@TaskWebApi_HostAddress = http://localhost:5245
+
+GET {{TaskWebApi_HostAddress}
+Accept: application/json
+
+###
